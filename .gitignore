@@ -1,0 +1,16 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.env.*
+/data/*
+!/data/README.md
+/model_outputs/
+Client.csv
+Report.csv
+Record.csv
+*.joblib
+.DS_Store
+Thumbs.db
